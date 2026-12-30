@@ -1,0 +1,17 @@
+# compiled programs
+test_clamp
+test_buggy
+*.o
+*.out
+*.dSYM/
+
+# secrets
+.env
+
+# Python
+__pycache__/
+.venv/
+
+# editor and system
+.vscode/
+.DS_Store

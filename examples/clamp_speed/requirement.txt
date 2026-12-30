@@ -1,0 +1,1 @@
+clamp_speed takes a speed in km/h as an integer. If it is below 0, it returns 0. If it is above 250, it returns 250. Otherwise it returns the speed unchanged.
